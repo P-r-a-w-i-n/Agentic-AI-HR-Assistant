@@ -1,0 +1,14 @@
+# Python bytecode and cache
+__pycache__/
+
+# Virtual environments
+venv/
+
+# Environment variables
+.env
+
+# IDE/editor files
+.vscode/
+
+
+employees.db

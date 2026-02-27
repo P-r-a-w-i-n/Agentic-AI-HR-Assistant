@@ -1,0 +1,41 @@
+{
+  "E001": {
+    "base_salary": 250000,
+    "currency": "USD",
+    "payslips": [
+      {"month": "2024-01", "gross": 20833, "tax": 6000, "net": 14833, "status": "paid"},
+      {"month": "2024-02", "gross": 20833, "tax": 6000, "net": 14833, "status": "paid"}
+    ]
+  },
+  "E002": {
+    "base_salary": 160000,
+    "currency": "USD",
+    "payslips": [
+      {"month": "2024-01", "gross": 13333, "tax": 3500, "net": 9833, "status": "paid"},
+      {"month": "2024-02", "gross": 13333, "tax": 3500, "net": 9833, "status": "paid"}
+    ]
+  },
+  "E003": {
+    "base_salary": 140000,
+    "currency": "USD",
+    "payslips": [
+      {"month": "2024-01", "gross": 9000, "tax": 2000, "net": 7000, "status": "paid"},
+      {"month": "2024-02", "gross": 9000, "tax": 2000, "net": 7000, "status": "paid"}
+    ]
+  },
+  "E004": {
+    "base_salary": 90000,
+    "currency": "USD",
+    "payslips": [
+      {"month": "2024-01", "gross": 7500, "tax": 1500, "net": 6000, "status": "paid"},
+      {"month": "2024-02", "gross": 7500, "tax": 1500, "net": 6000, "status": "paid"}
+    ]
+  },
+  "E005": {
+    "base_salary": 80000,
+    "currency": "USD",
+    "payslips": [
+      {"month": "2024-02", "gross": 6666, "tax": 1200, "net": 5466, "status": "paid"}
+    ]
+  }
+}

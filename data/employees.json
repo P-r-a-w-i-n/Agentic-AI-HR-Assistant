@@ -1,0 +1,52 @@
+[
+  {
+    "id": "E001",
+    "name": "Alice Smith",
+    "department": "Executive",
+    "role": "CEO",
+    "manager_id": null,
+    "email": "alice@company.com",
+    "joined": "2020-01-15",
+    "status": "active"
+  },
+  {
+    "id": "E002",
+    "name": "Bob Jones",
+    "department": "Engineering",
+    "role": "Engineering Manager",
+    "manager_id": "E001",
+    "email": "bob@company.com",
+    "joined": "2021-03-01",
+    "status": "active"
+  },
+  {
+    "id": "E003",
+    "name": "Charlie Davis",
+    "department": "Engineering",
+    "role": "Senior Engineer",
+    "manager_id": "E002",
+    "email": "charlie@company.com",
+    "joined": "2022-06-10",
+    "status": "active"
+  },
+  {
+    "id": "E004",
+    "name": "Diana Prince",
+    "department": "Sales",
+    "role": "Sales Executive",
+    "manager_id": "E001",
+    "email": "diana@company.com",
+    "joined": "2023-11-20",
+    "status": "notice_period"
+  },
+  {
+    "id": "E005",
+    "name": "Eve Adams",
+    "department": "Engineering",
+    "role": "Junior Engineer",
+    "manager_id": "E002",
+    "email": "eve@company.com",
+    "joined": "2024-02-01",
+    "status": "probation"
+  }
+]
